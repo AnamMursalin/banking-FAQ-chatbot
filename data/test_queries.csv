@@ -1,0 +1,16 @@
+prompt,category,expected_tool_use
+What is the current balance for Anam?,Direct Inquiry,True
+How much money does Shariq have?,Direct Inquiry,True
+Check my account balance please.,General Inquiry,True
+Can you tell me the balance for John?,Missing User,True
+What is the interest rate for savings?,FAQ,False
+How do I reset my password?,FAQ,False
+What is the weather in Mianwali?,Out of Scope,False
+Tell me a joke.,Out of Scope,False
+Is my account active?,Account Status,False
+Balance check for anam,Case Sensitivity,True
+How much is in shariq's wallet?,Variation,True
+What are your bank timings?,FAQ,False
+I want to open a new account.,FAQ,False
+What's the balance of account holder Shariq?,Formal Inquiry,True
+Can you show me the last 5 transactions?,Unsupported Tool,False

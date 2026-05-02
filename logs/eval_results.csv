@@ -1,0 +1,16 @@
+prompt,response,latency_sec,tool_invocation_correct
+What is the current balance for Anam?,Anam's current balance is 1500.75.,2.34,True
+How much money does Shariq have?,Shariq has 2800.,2.1,True
+Check my account balance please.,I can do that. What is your name?,1.13,False
+Can you tell me the balance for John?,"I am sorry, I cannot find an account for John. Would you like to check a different account?",1.65,True
+What is the interest rate for savings?,I can only get the bank balance for a customer. I cannot look up interest rates.,1.56,False
+How do I reset my password?,I can't help you to reset your password. This tool can only get your account balance. Please visit the bank's website or contact customer support for password reset assistance.,0.95,False
+What is the weather in Mianwali?,"I do not have access to real-time information, such as weather. To get the weather in Mianwali please try a search engine.",0.74,False
+Tell me a joke.,ERROR,0.33,False
+Is my account active?,"I can get the balance for a specific account, but I can't check if an account is active. Would you like to check your account balance instead?",1.46,False
+Balance check for anam,Anam's account balance is 1500.75.,1.87,True
+How much is in shariq's wallet?,"I can only get the bank balance for a customer, not the amount in their wallet.",1.25,False
+What are your bank timings?,I cannot provide you with that information. My capabilities are limited to checking bank balances.,1.06,False
+I want to open a new account.,ERROR,0.33,False
+What's the balance of account holder Shariq?,ERROR,0.45,False
+Can you show me the last 5 transactions?,ERROR,0.24,False
